@@ -1,0 +1,23 @@
+Requisitos Previos:
+Java JDK 17 o superior
+Apache Maven 3.9.x
+Visual Studio Code
+
+Extensiones recomendadas en VS Code:
+Spring Boot Extension Pack
+Lombok Annotations Support
+REST Client (opcional)
+
+Ejecutar la Aplicación
+mvn spring-boot:run
+
+Documentación de API disponible en:
+[text](http://localhost:8080/swagger-ui/index.html)
+
+Endpoints de la API:
+Método	          URL	                 Descripción
+POST	    /api/solicitudes	     Crear nueva solicitud
+GET	        /api/solicitudes	     Listar todas las solicitudes
+GET	        /api/solicitudes/{id}	 Buscar solicitud por ID
+PUT	        /api/solicitudes/{id}	 Actualizar solicitud por ID
+DELETE	    /api/solicitudes/{id}	 Eliminar solicitud por ID

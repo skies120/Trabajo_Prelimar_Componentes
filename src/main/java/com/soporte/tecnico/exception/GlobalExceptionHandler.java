@@ -1,0 +1,15 @@
+package com.soporte.tecnico.exception;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.ControllerAdvice;
+import org.springframework.web.bind.annotation.ExceptionHandler;
+
+
+@ControllerAdvice // Intercepta excepciones
+public class GlobalExceptionHandler {
+
+@ExceptionHandler(NotFoundException.class)
+public ResponseEntity<String> notFound(NotFoundException ex) {
+return new ResponseEntity<>(ex.getMessage(), HttpStatus.NOT_FOUND);
+}
+}
