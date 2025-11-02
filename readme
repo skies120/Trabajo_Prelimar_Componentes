@@ -21,3 +21,9 @@ GET	        /api/solicitudes	     Listar todas las solicitudes
 GET	        /api/solicitudes/{id}	 Buscar solicitud por ID
 PUT	        /api/solicitudes/{id}	 Actualizar solicitud por ID
 DELETE	    /api/solicitudes/{id}	 Eliminar solicitud por ID
+
+git init
+git add .
+git commit -m "mensaje"
+git remote add origin URL
+git push -u origin main
